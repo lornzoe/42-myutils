@@ -1,0 +1,27 @@
+{
+   <rl_initialize_suppression>
+   Memcheck:Leak
+   ...
+   fun:rl_initialize
+}
+
+{
+   <rl_redisplay_suppression>
+   Memcheck:Leak
+   ...
+   fun:rl_redisplay
+}
+
+{
+   <rl_set_prompt_suppression>
+   Memcheck:Leak
+   ...
+   fun:rl_set_prompt
+}
+
+{
+   <readline_internal_char_suppression>
+   Memcheck:Leak
+   ...
+   fun:readline_internal_char
+}
